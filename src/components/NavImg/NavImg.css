@@ -1,0 +1,23 @@
+.Nav-image{
+    
+    width:1819 px;
+    height: 58px;
+    border: 2px;
+    border-radius: 8px;
+    padding-top: 14px;
+    padding-bottom:14px ;
+    gap: 14px;
+    
+}
+@media(max-width:1400px)and (min-width:390px){
+   .Nav-image{ 
+    width:1339 px;
+    height: 48px;}
+}
+@media(max-width:390px){
+   .Nav-image{
+   
+    width:357px ;
+    height:45px ;
+   }
+}
